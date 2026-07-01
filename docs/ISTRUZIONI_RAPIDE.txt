@@ -1,0 +1,26 @@
+ISTRUZIONI RAPIDE - FinancePlus Mail Archive Enterprise V1.2
+
+1) Apri Apps Script
+2) Sostituisci Code.gs con il nuovo Code.gs
+3) Sostituisci Index.html con il nuovo Index.html
+4) Mostra il manifest e sostituisci appsscript.json
+5) Salva
+6) Esegui setup e autorizza
+7) Deployment > Gestisci deployment > Matita > Nuova versione
+8) Apri la Web App
+9) Premi Inizializza struttura
+10) Vai su Scarica Mail
+11) Imposta una sola volta periodo, max thread, report, fino a oggi
+12) Premi Salva impostazioni
+13) Premi Scarica adesso oppure Attiva automatico
+
+NUOVE FUNZIONI:
+- Clienti creati automaticamente in anagrafica
+- Mittenti rilevati automaticamente da Gmail
+- Documenti non abbinati in cartella Temporanea - Da abbinare
+- Impostazioni salvate nel foglio Configurazione
+- Scarico automatico con trigger orario
+- Eliminazione email salvate selezionate dalla dashboard
+
+
+V1.3: scarica SOLO dai mittenti autorizzati indicati in Code.gs > CONFIG.ALLOWED_SENDERS.
